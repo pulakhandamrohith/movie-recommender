@@ -56,6 +56,10 @@ def train_and_save():
     print("Training complete. Saved movies.pkl and similarity.pkl")
 
 def load_trained():
+    # If model files don't exist, build them
+    if not os.path.exists(MOVIES_PKL) or not os.path.exists(SIM_PKL):
+        train_and_save()
+
     with open(MOVIES_PKL, "rb") as f:
         movies = pickle.load(f)
     with open(SIM_PKL, "rb") as f:
