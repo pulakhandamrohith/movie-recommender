@@ -10,7 +10,7 @@ This application recommends movies similar to a selected movie by analyzing **te
 
 The project uses a movie metadata dataset stored locally in this repository as: movies.csv
 
-The dataset contains both structured and unstructured information about movies. Only the columns relevant for **content-based filtering** are used.
+The dataset is a structured movie metadata dataset, and the recommendation is based on text features extracted from specific columns.
 
 Columns used in the model:
 - title  
