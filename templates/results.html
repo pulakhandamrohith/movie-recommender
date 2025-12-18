@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Recommendations for {{ base_movie }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Recommendations for "{{ base_movie }}"</h1>
+
+    <a href="{{ url_for('index') }}">&larr; Back</a>
+
+    {% if recommendations %}
+      <ul class="movie-list">
+        {% for item in recommendations %}
+        <li>
+          <strong>{{ item.title }}</strong>
+          <span class="score">Similarity: {{ "%.2f"|format(item.score) }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No recommendations found (maybe the title is missing).</p>
+    {% endif %}
+  </div>
+</body>
+</html>

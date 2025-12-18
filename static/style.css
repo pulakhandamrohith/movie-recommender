@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #f5f5f5;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #1e1e1e;
+    border-radius: 8px;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+  }
+  
+  button {
+    padding: 10px 16px;
+    background: #03a9f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #0288d1;
+  }
+  
+  .movie-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .movie-list li {
+    margin: 8px 0;
+    padding: 8px;
+    background: #2a2a2a;
+    border-radius: 4px;
+  }
+  
+  .score {
+    float: right;
+    color: #bbb;
+  }
+  
